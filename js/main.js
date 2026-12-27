@@ -74,11 +74,8 @@
     reveal('.art-me img', '.art', { yPercent: 14, autoAlpha: 0, delay: 0.2 });
     reveal('.more .strip', '.beyond', { xPercent: 30, autoAlpha: 0 });
     reveal('.list', '.beyond', { y: 90, rotation: '+=5', autoAlpha: 0 });
-    reveal('.deco-g', '.deco-g', { y: 100, rotation: 14, autoAlpha: 0 });
     reveal('.deco-c', '.edu', { x: 160, rotation: 24, autoAlpha: 0, delay: 0.2 });
     reveal('.deco-d', '.slip-2', { x: -160, rotation: -20, autoAlpha: 0, delay: 0.2 });
-    reveal('.deco-e', '.courses', { x: 160, rotation: 22, autoAlpha: 0, delay: 0.2 });
-    reveal('.deco-f', '.price', { x: -160, rotation: -18, autoAlpha: 0, delay: 0.2 });
     reveal('.deco-a', '.line', { y: 80, rotation: 14, autoAlpha: 0, delay: 0.15 });
     reveal('.deco-b', '.reach', { scale: 0.5, rotation: -70, autoAlpha: 0 });
     reveal('.line', '.line', { y: 60, rotation: '-=6', autoAlpha: 0 });
