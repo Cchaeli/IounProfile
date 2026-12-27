@@ -20,7 +20,7 @@
       .fromTo('h1 .ink', { clipPath: 'inset(-40% 100% -40% -10%)' }, { clipPath: 'inset(-40% -10% -40% -10%)', duration: 1.05, ease: 'power1.inOut', clearProps: 'clipPath' }, 0.95)
       .from('.label img, .label p', { xPercent: -60, rotation: -16, autoAlpha: 0, duration: 0.6, ease: 'back.out(1.4)' }, 1.25)
       .from('.fullname', { xPercent: -12, autoAlpha: 0, duration: 0.45 }, 1.6)
-      .from('.intro-clip, .actions, .now', { autoAlpha: 0, y: 14, duration: 0.45, stagger: 0.08 }, 1.7);
+      .from('.intro-clip, .to-edu, .actions, .now', { autoAlpha: 0, y: 14, duration: 0.45, stagger: 0.08 }, 1.7);
   });
 
   // Desktop: scenes 1 and 3 hold still while the collage moves.

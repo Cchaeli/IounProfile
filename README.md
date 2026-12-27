@@ -29,8 +29,6 @@ Fonts: Chonburi, Charmonman, IBM Plex Sans Thai Looped (SIL Open Font License, i
 Motion: GSAP (https://gsap.com/standard-license).
 Photos and collage artwork from the owner's Canva design. Paper textures were made for this site.
 
-## ใส่คลิปแนะนำผู้สอน
+## เปลี่ยนคลิปแนะนำตัว
 
-ใน `index.html` หา `class="intro-clip"` แล้วแทนที่ของข้างในด้วยคลิปจริง เช่น
-
-    <video src="assets/intro.mp4" controls playsinline preload="metadata"></video>
+แทนที่ไฟล์ `assets/video/intro.mp4` (คลิป) และ `assets/video/intro-poster.jpg` (ภาพปก) โดยใช้ชื่อเดิม

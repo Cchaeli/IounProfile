@@ -73,8 +73,10 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
         <div class="intro">
           <h1 id="name"><span class="ink"><span class="phi">พี่</span>ไออุ่น</span></h1>
           <p class="fullname">นางสาว ณัฐธภัสสร ผลสวัสดิ์</p>
-          <!-- คลิปแนะนำผู้สอน: replace the contents of .intro-clip with the <video> or <iframe> once the clip is ready (see README). -->
-          <div class="intro-clip"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M3 4 57 1l2 55-56 3z" fill="#b02c28"/><path d="M23 17v27l22-14z" fill="#fff"/></svg><p>คลิปแนะนำตัว <span>เร็วๆ นี้</span></p></div>
+          <div class="peek">
+            <div class="intro-clip"><video src="assets/video/intro.mp4" poster="assets/video/intro-poster.jpg" controls playsinline preload="none" aria-label="คลิปแนะนำตัวพี่ไออุ่น"></video></div>
+            <a class="btn to-edu" href="#edu"><span>ประวัติการศึกษา</span><span>และผลงาน</span></a>
+          </div>
           <p class="actions">
             <a class="btn" href="https://www.instagram.com/ccha_e_li/" target="_blank" rel="noopener">ทักทาง Instagram</a>
             <a class="textlink" href="#courses">ดูคอร์สและราคา</a>
@@ -86,7 +88,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
     </div>
   </section>
 
-  <section class="edu" aria-labelledby="edu-h">
+  <section id="edu" class="edu" aria-labelledby="edu-h">
     <img class="deco deco-c" src="assets/img/deco-c.webp" alt="" width="820" height="560" loading="lazy">
     <img class="deco deco-d" src="assets/img/deco-d.webp" alt="" width="820" height="460" loading="lazy">
     <h2 id="edu-h" class="strip strip-blue">ประวัติการศึกษา</h2>
