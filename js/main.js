@@ -1,4 +1,11 @@
 (function () {
+  // Contact pop-up. If the browser can't show it, the link still goes to the contact section.
+  var ways = document.getElementById('ways');
+  if (ways && ways.showModal) {
+    document.getElementById('open-ways').addEventListener('click', function (e) { e.preventDefault(); ways.showModal(); });
+    ways.addEventListener('click', function (e) { if (e.target === ways) ways.close(); });
+  }
+
   var root = document.documentElement;
   var show = function () { root.classList.remove('will-animate'); };
   if (!window.gsap || !window.ScrollTrigger) { show(); return; }
