@@ -28,3 +28,9 @@ On GitHub: Settings → Pages → Deploy from a branch → `main`, `/ (root)` �
 Fonts: Chonburi, Charmonman, IBM Plex Sans Thai Looped (SIL Open Font License, in `assets/fonts`).
 Motion: GSAP (https://gsap.com/standard-license).
 Photos and collage artwork from the owner's Canva design. Paper textures were made for this site.
+
+## ใส่คลิปแนะนำผู้สอน
+
+ใน `index.html` หา `class="intro-clip"` แล้วแทนที่ของข้างในด้วยคลิปจริง เช่น
+
+    <video src="assets/intro.mp4" controls playsinline preload="metadata"></video>

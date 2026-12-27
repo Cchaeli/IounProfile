@@ -20,7 +20,7 @@
       .fromTo('h1 .ink', { clipPath: 'inset(-40% 100% -40% -10%)' }, { clipPath: 'inset(-40% -10% -40% -10%)', duration: 1.05, ease: 'power1.inOut', clearProps: 'clipPath' }, 0.95)
       .from('.label img, .label p', { xPercent: -60, rotation: -16, autoAlpha: 0, duration: 0.6, ease: 'back.out(1.4)' }, 1.25)
       .from('.fullname', { xPercent: -12, autoAlpha: 0, duration: 0.45 }, 1.6)
-      .from('.teaches, .actions, .now', { autoAlpha: 0, y: 14, duration: 0.45, stagger: 0.08 }, 1.7);
+      .from('.intro-clip, .actions, .now', { autoAlpha: 0, y: 14, duration: 0.45, stagger: 0.08 }, 1.7);
   });
 
   // Desktop: scenes 1 and 3 hold still while the collage moves.
@@ -70,6 +70,9 @@
     reveal('.edu .strip', '.edu', { xPercent: -40, autoAlpha: 0 });
     reveal('.slip-1', '.slips', { x: -140, rotation: '-=9', autoAlpha: 0 });
     reveal('.slip-2', '.slip-2', { x: 140, rotation: '+=9', autoAlpha: 0 });
+    reveal('.photo-talk', '.art', { x: -80, rotation: '-=8', autoAlpha: 0 });
+    reveal('.photo-camp', '.art', { x: 80, rotation: '+=9', autoAlpha: 0, delay: 0.12 });
+    reveal('.photo-group', '.photo-group', { y: 70, rotation: '+=7', autoAlpha: 0 });
     reveal('.art-back img', '.art', { rotation: -12, scale: 0.85, autoAlpha: 0 });
     reveal('.art-me img', '.art', { yPercent: 14, autoAlpha: 0, delay: 0.2 });
     reveal('.more .strip', '.beyond', { xPercent: 30, autoAlpha: 0 });
@@ -81,6 +84,7 @@
     reveal('.line', '.line', { y: 60, rotation: '-=6', autoAlpha: 0 });
     reveal('.pad', '.pad', { y: 110, rotation: '-=5', autoAlpha: 0 });
     reveal('.price', '.price', { y: 90, rotation: '+=7', autoAlpha: 0 });
+    reveal('.shout', '.standing', { scale: 0.6, rotation: '-=14', autoAlpha: 0, delay: 0.25 });
     reveal('.ig', '.ig', { y: 60, rotation: '+=6', autoAlpha: 0 });
   });
 
